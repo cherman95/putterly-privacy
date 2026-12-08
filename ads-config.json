@@ -1,0 +1,9 @@
+{
+  "ads_enabled": true,
+  "min_ad_policy_version": 0,
+  "interstitial_every_n": 3,
+  "interstitial_min_gap_sec": 90,
+  "max_interstitials_per_session": 6,
+  "max_rewarded_per_day": 20,
+  "max_ad_clicks_per_day": 2
+}
